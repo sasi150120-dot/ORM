@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 28/11/2026
 
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
@@ -37,15 +37,16 @@ class Student(models.Model):
     def __str__(self):
       return self.name
 
-      ### admin.py
-```python
+'''
+### admin.py
+'''python
 from django.contrib import admin
 from .models import Student
 
 @admin.register(Student)
 class StudentAdmin(admin.ModelAdmin):
-    list_display = ('id', 'name', 'age', 'city')'''
-
+    list_display = ('id', 'name', 'age', 'city')
+'''
 ## OUTPUT
 
 ![output](Screenshot.png)
