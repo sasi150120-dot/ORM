@@ -49,7 +49,7 @@ class StudentAdmin(admin.ModelAdmin):
 '''
 ## OUTPUT
 
-![output](Screenshot.png)
+![output](screenshot.png)
 
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
